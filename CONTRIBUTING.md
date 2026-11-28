@@ -1,3 +1,5 @@
+# Contributing Guidelines
+
 # Contributing to GuardEx
 
 Thank you for considering contributing to GuardEx! This document provides guidelines for contributing to the project.
